@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DRIUM | 빛을 드리우다</title>
+  <meta name="description" content="DRIUM 드리움 — 창과 공간에 빛과 결을 드리우는 맞춤 커튼·블라인드·패브릭 브랜드." />
+
+  <!-- Open Graph -->
+  <!-- TODO: 배포 도메인 확정 시 og:url / og:image 를 절대 URL로 교체 -->
+  <meta property="og:title" content="DRIUM | 빛을 드리우다" />
+  <meta property="og:description" content="창과 공간에 빛을 드리우는 맞춤 커튼 — DRIUM" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/egafe_furniture.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+  <!-- Pretendard -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@latest/dist/web/static/pretendard.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- 스크롤 진행 표시줄 -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="DRIUM 홈">DRIUM</a>
+
+    <nav class="nav" id="primary-nav" aria-label="주요 메뉴">
+      <a href="#why">WHY</a>
+      <a href="#products">PRODUCTS</a>
+      <a href="#partnership">PARTNERSHIP</a>
+      <a href="#process">PROCESS</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-label="메뉴 열기"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+    >
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <!-- ===== SECTION 1 · HERO (영상 유지) ===== -->
+  <section class="hero" id="hero">
+    <video
+      class="hero__video"
+      src="assets/video/hero.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+    ></video>
+
+    <!-- 오버레이 2겹 -->
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__gradient" aria-hidden="true"></div>
+    <!-- 우하단 워터마크 차단 레이어 -->
+    <div class="hero__corner-mask" aria-hidden="true"></div>
+
+    <!-- 카피 (좌하단 정렬) -->
+    <div class="hero__copy">
+      <h1 class="hero__title load-up" style="--delay: 0s">DRAPE YOUR<br />LIGHT</h1>
+      <p class="hero__sub load-up" style="--delay: 0.15s">창과 공간에 빛과 결을 드리우다 — 맞춤 커튼 브랜드 드리움</p>
+      <a class="hero__cta load-up" href="#contact" style="--delay: 0.3s">맞춤 상담 문의 →</a>
+    </div>
+
+    <!-- 스크롤 유도 -->
+    <a class="hero__scroll" href="#why" aria-label="아래로 스크롤">
+      <span class="hero__scroll-label">SCROLL</span>
+      <span class="hero__scroll-arrow" aria-hidden="true">↓</span>
+    </a>
+  </section>
+
+  <!-- ===== SECTION 2 · WHY ===== -->
+  <section class="section section--soft" id="why">
+    <div class="section__inner">
+      <p class="eyebrow reveal">WHY DRIUM</p>
+      <h2 class="section__headline reveal">Made to Measure</h2>
+      <p class="section__sub reveal">공간에 꼭 맞춘 한 벌</p>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card__num">01</span>
+          <h3 class="card__title">1cm 단위 맞춤 제작</h3>
+          <p class="card__desc">창 크기·주름·길이까지 1cm 단위로 맞춤 재단. 어떤 창에도 빈틈 없이 떨어집니다.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__num">02</span>
+          <h3 class="card__title">기능성 원단</h3>
+          <p class="card__desc">차광 1~3급·방염·워셔블 원단을 폭넓게 보유. 빛과 소음, 관리까지 한 번에 해결합니다.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__num">03</span>
+          <h3 class="card__title">실측·시공 서비스</h3>
+          <p class="card__desc">실측부터 설치까지 전문 시공팀이 방문. 봉·레일 설치 후 마감 정리까지 책임집니다.</p>
+        </article>
+        </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION · STATS (검정 풀블리드) ===== -->
+  <section class="section section--dark stats" id="stats">
+    <div class="section__inner">
+      <dl class="stats__grid" id="stats-grid">
+        <div class="stat">
+          <dd class="stat__num" data-target="12000" data-suffix="+">12,000+</dd>
+          <dt class="stat__label">누적 시공 사례</dt>
+        </div>
+        <div class="stat">
+          <dd class="stat__num" data-target="350" data-suffix="+">350+</dd>
+          <dt class="stat__label">보유 원단 컬러</dt>
+        </div>
+        <div class="stat">
+          <dd class="stat__num" data-target="92" data-suffix="%">92%</dd>
+          <dt class="stat__label">재구매·추천율</dt>
+        </div>
+        <div class="stat">
+          <dd class="stat__num" data-target="80" data-suffix="+">80+</dd>
+          <dt class="stat__label">협력 인테리어 업체</dt>
+        </div>
+        </dl>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3 · PRODUCTS ===== -->
+  <section class="section" id="products">
+    <div class="section__inner">
+      <p class="eyebrow reveal">LINEUP</p>
+      <h2 class="section__headline reveal">Window Lineup</h2>
+      <p class="section__lead reveal">창을 완성하는 결, 빛을 다루는 한 벌.</p>
+
+      
+      <div class="product-group reveal">
+        <div class="group-head">
+          <span class="group-head__idx">01</span>
+          <h3 class="group-head__title">CURTAIN</h3>
+          <span class="group-head__sub">커튼</span>
+        </div>
+        <div class="products">
+          
+          <a class="product" data-link="blackout_curtain" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/egafe_furniture.jpg" alt="암막커튼 (Blackout)" loading="eager" fetchpriority="high" width="1200" height="799" />
+            </span>
+            <span class="product__name">암막커튼 (Blackout)</span>
+            <span class="product__desc">빛을 99% 차단하는 3급 암막 원단. 침실·홈시어터의 숙면과 몰입을 위한 깊은 어둠을 만듭니다.</span>
+          </a>
+          
+          <a class="product" data-link="linen_curtain" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/egafe_table.jpg" alt="린넨커튼 (Linen)" loading="eager" width="1200" height="799" />
+            </span>
+            <span class="product__name">린넨커튼 (Linen)</span>
+            <span class="product__desc">자연스러운 결이 살아있는 워싱 린넨. 은은하게 빛을 걸러 공간에 따뜻한 채도를 더합니다.</span>
+          </a>
+          
+          <a class="product" data-link="sheer_curtain" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/speedrack.jpg" alt="쉬어커튼 (Sheer)" loading="eager" width="1200" height="799" />
+            </span>
+            <span class="product__name">쉬어커튼 (Sheer)</span>
+            <span class="product__desc">비치는 듯 가벼운 속커튼. 사생활은 지키고 햇살은 부드럽게 들이는 레이어드의 기본입니다.</span>
+          </a>
+          
+          <a class="product" data-link="washing_curtain" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/speedrack_max.jpg" alt="워싱 면커튼 (Washing)" loading="lazy" width="1200" height="1200" />
+            </span>
+            <span class="product__name">워싱 면커튼 (Washing)</span>
+            <span class="product__desc">물세탁 가능한 데일리 면 원단. 구김마저 멋이 되는 편안한 질감으로 어디에나 잘 어울립니다.</span>
+          </a>
+          
+          <a class="product" data-link="velvet_curtain" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/homdent.jpg" alt="벨벳커튼 (Velvet)" loading="lazy" width="966" height="658" />
+            </span>
+            <span class="product__name">벨벳커튼 (Velvet)</span>
+            <span class="product__desc">깊고 묵직한 벨벳의 드레이프. 보온·방음에 강하고 공간에 호텔 같은 무게감을 더합니다.</span>
+          </a>
+          </div>
+      </div>
+      
+      <div class="product-group reveal">
+        <div class="group-head">
+          <span class="group-head__idx">02</span>
+          <h3 class="group-head__title">BLIND</h3>
+          <span class="group-head__sub">블라인드</span>
+        </div>
+        <div class="products">
+          
+          <a class="product" data-link="wood_blind" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/subyeonggwa.jpg" alt="우드 블라인드 (Wood)" loading="lazy" width="1200" height="799" />
+            </span>
+            <span class="product__name">우드 블라인드 (Wood)</span>
+            <span class="product__desc">천연 오크 질감의 슬랫으로 빛의 각도를 1도 단위로 조절. 따뜻한 우드톤이 공간의 격을 높입니다.</span>
+          </a>
+          
+          <a class="product" data-link="combi_blind" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/jeondongjip.jpg" alt="콤비 블라인드 (Combi)" loading="lazy" width="1000" height="1000" />
+            </span>
+            <span class="product__name">콤비 블라인드 (Combi)</span>
+            <span class="product__desc">투명·불투명 원단이 겹치는 이중 구조. 한 번의 조절로 채광과 차광을 자유롭게 넘나듭니다.</span>
+          </a>
+          
+          <a class="product" data-link="roll_screen" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/kkachi.jpg" alt="롤스크린 (Roll)" loading="lazy" width="1000" height="1000" />
+            </span>
+            <span class="product__name">롤스크린 (Roll)</span>
+            <span class="product__desc">군더더기 없는 미니멀 롤업. 주방·욕실·사무공간까지 깔끔하게 마감하는 실용의 정석입니다.</span>
+          </a>
+          </div>
+      </div>
+      
+      <div class="product-group reveal">
+        <div class="group-head">
+          <span class="group-head__idx">03</span>
+          <h3 class="group-head__title">FABRIC</h3>
+          <span class="group-head__sub">프리미엄 원단 / 포인트 커튼</span>
+        </div>
+        <div class="products products--two">
+          
+          <a class="product" data-link="premium_fabric" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/diesel.jpg" alt="프리미엄 원단 (Premium Fabric)" loading="lazy" width="1200" height="1200" />
+            </span>
+            <span class="product__name">프리미엄 원단 (Premium Fabric)</span>
+            <span class="product__desc">리넨·코튼·벨벳까지 엄선한 원단 스와치. 색과 결을 직접 보고 고르는 드리움만의 큐레이션 컬렉션입니다.</span>
+          </a>
+          
+          <a class="product" data-link="pattern_curtain" href="https://smartstore.naver.com/drium" target="_blank" rel="noopener">
+            <span class="product__thumb">
+              <img src="assets/img/ventera.jpg" alt="패턴 커튼 (Pattern)" loading="lazy" width="1000" height="1200" />
+            </span>
+            <span class="product__name">패턴 커튼 (Pattern)</span>
+            <span class="product__desc">은은한 꽃무늬가 들어간 포인트 커튼. 단조로운 공간에 무드를 더하는 프렌치 무드의 패턴 라인입니다.</span>
+          </a>
+          </div>
+      </div>
+      </div>
+  </section>
+
+  <!-- ===== SECTION 4 · PARTNERSHIP (검정 반전) ===== -->
+  <section class="section section--dark" id="partnership">
+    <div class="section__inner">
+      <p class="eyebrow reveal">PARTNERSHIP</p>
+      <p class="statement reveal">좋은 창은 공간의 첫인상입니다.<br />드리움이 그 결을 함께 짓겠습니다.</p>
+      <ul class="statement__list">
+        <li class="reveal">인테리어·시공 파트너에게 도매 공급가와 안정적인 납기를 약속합니다.</li>
+        <li class="reveal">실측·디자인 제안부터 설치까지 전 과정을 함께 지원합니다.</li>
+        <li class="reveal">샘플 북과 원단 스와치를 상시 제공해 제안을 돕습니다.</li>
+        </ul>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5 · PROCESS ===== -->
+  <section class="section" id="process">
+    <div class="section__inner">
+      <p class="eyebrow reveal">PROCESS</p>
+      <h2 class="section__headline reveal">How We Work</h2>
+      <p class="section__sub reveal">맞춤 커튼은 이렇게 완성됩니다</p>
+
+      <ol class="timeline">
+        <li class="step reveal">
+          <span class="step__num">01</span>
+          <h3 class="step__title">상담·실측</h3>
+          <p class="step__desc">방문 또는 화상 상담으로 정확히 실측</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">02</span>
+          <h3 class="step__title">원단·디자인 선택</h3>
+          <p class="step__desc">샘플로 원단·주름·컬러 결정</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">03</span>
+          <h3 class="step__title">맞춤 제작</h3>
+          <p class="step__desc">1cm 단위 재단 및 봉제</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">04</span>
+          <h3 class="step__title">설치·마감</h3>
+          <p class="step__desc">전문 시공팀 방문 설치 및 마감</p>
+        </li>
+        </ol>
+    </div>
+  </section>
+
+  <!-- ===== SECTION · FAQ ===== -->
+  <section class="section section--soft" id="faq">
+    <div class="section__inner section__inner--narrow">
+      <p class="eyebrow reveal">FAQ</p>
+      <h2 class="section__headline reveal">FAQ</h2>
+      <p class="section__sub reveal">자주 묻는 질문</p>
+
+      <div class="faq reveal">
+        <div class="faq__item">
+          <h3 class="faq__q">
+            <button type="button" class="faq__trigger" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+              <span>실측은 꼭 방문해야 하나요?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-a1" role="region" aria-labelledby="faq-q1">
+            <p class="faq__a">수도권은 무료 방문 실측, 그 외 지역은 셀프 실측 가이드와 화상 상담으로 도와드립니다.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <h3 class="faq__q">
+            <button type="button" class="faq__trigger" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+              <span>제작 기간은 얼마나 걸리나요?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-a2" role="region" aria-labelledby="faq-q2">
+            <p class="faq__a">재고 원단 기준 영업일 5~7일, 맞춤 주문 원단은 7~10일 정도 소요됩니다.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <h3 class="faq__q">
+            <button type="button" class="faq__trigger" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+              <span>차광 등급은 어떻게 고르나요?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-a3" role="region" aria-labelledby="faq-q3">
+            <p class="faq__a">침실은 2~3급, 거실은 1급 또는 쉬어 레이어드를 권장합니다. 상담 시 공간에 맞춰 안내드립니다.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <h3 class="faq__q">
+            <button type="button" class="faq__trigger" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+              <span>세탁·관리는 어떻게 하나요?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-a4" role="region" aria-labelledby="faq-q4">
+            <p class="faq__a">워셔블 원단은 가정용 세탁이 가능하고, 그 외 원단은 드라이클리닝을 권장합니다. 원단별 케어 라벨을 제공합니다.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <h3 class="faq__q">
+            <button type="button" class="faq__trigger" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+              <span>시공·설치도 해주시나요?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-a5" role="region" aria-labelledby="faq-q5">
+            <p class="faq__a">네. 봉·레일 설치부터 커튼 걸기, 마감 정리까지 전문 시공팀이 책임지고 진행합니다.</p>
+          </div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6 · CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="section__inner">
+      <p class="eyebrow reveal">CONTACT</p>
+      <h2 class="section__headline reveal">Let&#39;s Dress Your Window</h2>
+      <p class="section__sub reveal">당신의 창을 함께 짓습니다</p>
+
+      <div class="contact-box reveal">
+        <h3 class="contact-box__title">맞춤 상담·견적 문의</h3>
+        <dl class="contact-box__list">
+          <div>
+            <dt>이메일</dt>
+            <dd><a href="mailto:partner@drium.co.kr">partner@drium.co.kr</a></dd>
+          </div>
+          <div>
+            <dt>전화</dt>
+            <dd><a href="tel:0269527180">02-6952-7180</a></dd>
+          </div>
+          <div>
+            <dt>카카오톡</dt>
+            <dd>drium</dd>
+          </div>
+        </dl>
+        <a class="btn btn--fill" href="mailto:partner@drium.co.kr?subject=[드리움 맞춤 커튼 상담 문의]">상담 신청하기</a>
+      </div>
+
+      <p class="contact-note reveal">
+        일반 / CS 문의 <a href="mailto:cs@drium.co.kr">cs@drium.co.kr</a>
+        &middot; 운영시간 평일 10:00–19:00
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 7 · FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="wordmark footer__wordmark" href="#top" aria-label="DRIUM 홈">DRIUM</a>
+
+      <div class="footer__info">
+        <p>주식회사 드리움 &nbsp;|&nbsp; 대표 한서연 &nbsp;|&nbsp; 사업자등록번호 214-88-01779</p>
+        <p>서울 강남구 논현로152길 21, 드리움 디자인하우스 3층</p>
+        <p>
+          <a href="mailto:partner@drium.co.kr">partner@drium.co.kr</a>
+          &middot; <a href="tel:0269527180">02-6952-7180</a>
+        </p>
+      </div>
+
+      <nav class="footer__sns" aria-label="SNS">
+        <a href="https://instagram.com/drium.official" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://blog.naver.com/drium_co" target="_blank" rel="noopener">Blog</a>
+        <a href="https://pf.kakao.com/_driumxx" target="_blank" rel="noopener">KakaoTalk (drium)</a>
+        </nav>
+
+      <p class="footer__copy">© 2026 DRIUM Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 맨 위로 버튼 -->
+  <button class="to-top" id="to-top" type="button" aria-label="맨 위로 이동">
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
